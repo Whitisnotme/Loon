@@ -1,0 +1,118 @@
+#Loon Config
+#Date: 2026.05.10
+#Author: Whitisnotme
+
+[General]
+ip-mode= v4-only
+ipv6-vif= off
+hijack-dns= *:53
+dns-server= 223.5.5.5, 119.29.29.29
+doh-server= https://cloudflare-dns.com/dns-query, https://dns.google/dns-query
+doq-server= quic://unfiltered.adguard-dns.com
+sni-sniffing= true
+disable-stun= true
+dns-reject-mode= LoopbackIP
+domain-reject-mode= DNS
+udp-fallback-mode= REJECT
+internet-test-url= http://connectivitycheck.platform.hicloud.com/generate_204
+proxy-test-url= http://www.gstatic.com/generate_204
+test-timeout= 5
+interface-mode= auto
+disconnect-on-policy-change= false
+allow-wifi-access= true
+mitm-on-wifi-access= true
+wifi-access-http-port= 12700
+wifi-access-socks5-port= 12701
+skip-proxy = 192.168.0.0/16, 172.16.0.0/12, 10.0.0.0/8, localhost, *.local, e.crashlynatics.com
+bypass-tun = 10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12, 192.0.0.0/24, 192.0.2.0/24, 192.88.99.0/24, 192.168.0.0/16, 198.51.100.0/24, 203.0.113.0/24, 224.0.0.0/4, 255.255.255.255/32
+geoip-url= https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country.mmdb
+ipasn-url= https://raw.githubusercontent.com/Loyalsoldier/geoip/release/GeoLite2-ASN.mmdb
+
+[Proxy]
+
+[Remote Proxy]
+
+[Proxy Group]
+Available = select,ALL,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Available.png
+Ad-Block = select,DIRECT,REJECT,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/Adblock.png
+AI = select,Available,TW-Select,TW-Auto,JP-Select,JP-Auto,KR-Select,KR-Auto,US-Select,US-Auto,SG-Select,SG-Auto,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/OpenAI.png
+Apple = select,DIRECT,Available,HK-Select,HK-Auto,TW-Select,TW-Auto,JP-Select,JP-Auto,KR-Select,KR-Auto,US-Select,US-Auto,SG-Select,SG-Auto,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/Apple.png
+BiliBili = select,DIRECT,Available,HK-Select,HK-Auto,TW-Select,TW-Auto,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/Bili.png
+Disney = select,Available,HK-Select,HK-Auto,TW-Select,TW-Auto,JP-Select,JP-Auto,KR-Select,KR-Auto,US-Select,US-Auto,SG-Select,SG-Auto,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/DisneyPlus.png
+Game = select,DIRECT,Available,HK-Select,HK-Auto,TW-Select,TW-Auto,JP-Select,JP-Auto,KR-Select,KR-Auto,US-Select,US-Auto,SG-Select,SG-Auto,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/GAME.png
+Google = select,Available,HK-Select,HK-Auto,TW-Select,TW-Auto,JP-Select,JP-Auto,KR-Select,KR-Auto,US-Select,US-Auto,SG-Select,SG-Auto,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/Google.png
+Instagram = select,Available,HK-Select,HK-Auto,TW-Select,TW-Auto,JP-Select,JP-Auto,KR-Select,KR-Auto,US-Select,US-Auto,SG-Select,SG-Auto,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/Instagram.png
+Microsoft = select,DIRECT,Available,HK-Select,HK-Auto,TW-Select,TW-Auto,JP-Select,JP-Auto,KR-Select,KR-Auto,US-Select,US-Auto,SG-Select,SG-Auto,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/Microsoft.png
+PayPal = select,DIRECT,Available,HK-Select,HK-Auto,TW-Select,TW-Auto,JP-Select,JP-Auto,KR-Select,KR-Auto,US-Select,US-Auto,SG-Select,SG-Auto,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/Paypal.png
+Speedtest = select,DIRECT,Available,HK-Select,HK-Auto,TW-Select,TW-Auto,JP-Select,JP-Auto,KR-Select,KR-Auto,US-Select,US-Auto,SG-Select,SG-Auto,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/Speedtest.png
+Spotify = select,DIRECT,Available,HK-Select,HK-Auto,TW-Select,TW-Auto,JP-Select,JP-Auto,KR-Select,KR-Auto,US-Select,US-Auto,SG-Select,SG-Auto,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/Spotify.png
+Telegram = select,Available,HK-Select,HK-Auto,TW-Select,TW-Auto,JP-Select,JP-Auto,KR-Select,KR-Auto,US-Select,US-Auto,SG-Select,SG-Auto,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/Telegram.png
+TikTok = select,Available,HK-Select,HK-Auto,TW-Select,TW-Auto,JP-Select,JP-Auto,KR-Select,KR-Auto,US-Select,US-Auto,SG-Select,SG-Auto,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/TikTok.png
+YouTube = select,Available,HK-Select,HK-Auto,TW-Select,TW-Auto,JP-Select,JP-Auto,KR-Select,KR-Auto,US-Select,US-Auto,SG-Select,SG-Auto,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/YouTube.png
+HK-Select = select,HK,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/HK.png
+TW-Select = select,TW,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
+JP-Select = select,JP,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
+KR-Select = select,KR,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png
+US-Select = select,US,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
+SG-Select = select,SG,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
+HK-Auto = url-test,HK,interval = 20,tolerance = 50,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/HK.png
+TW-Auto = url-test,TW,interval = 20,tolerance = 50,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
+JP-Auto = url-test,JP,interval = 20,tolerance = 50,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
+KR-Auto = url-test,KR,interval = 20,tolerance = 50,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png
+US-Auto = url-test,US,interval = 20,tolerance = 50,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
+SG-Auto = url-test,SG,interval = 20,tolerance = 50,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
+
+[Remote Filter]
+ALL = NameRegex, FilterKey = ".*"
+HK = NameRegex, FilterKey = "(?i)🇭🇰|香港|港|穗|深港|京港|(\b(HK|HongKong|Hong Kong|HKBN|HGC|HKIX)\b)"
+TW = NameRegex, FilterKey = "(?i)🇹🇼|台湾|臺湾|台|台中|台北|高雄|新竹|(\b(TW|Taiwan|TaiWan|TPE|TWBN|TW-)\b)"
+JP = NameRegex, FilterKey = "(?i)🇯🇵|日本|东京|大阪|埼玉|九州|北海道|软银|东京都|大阪府|大阪市|大阪城|东京塔|东京湾|(\b(JP|Japan|Tokyo|Softbank|IIJ|KDDI|NTT|TYO|KIX|HND|NRT)\b)"
+KR = NameRegex, FilterKey = "(?i)🇰🇷|韩国|韓國|首尔|首爾|韩|仁川|釜山|济州|(\b(KR|Korea|South.?Korea|SEL|ICN|PUS)\b)"
+US = NameRegex, FilterKey = "(?i)🇺🇸|美国|美|洛杉矶|圣何塞|达拉斯|芝加州|纽约|西雅图|弗吉尼亚|亚特兰大|芝加哥|凤凰城|波特兰|(\b(US|United States|USA|LAX|SJC|SEA|IAD|DFW|ATL|PHX)\b)"
+SG = NameRegex, FilterKey = "(?i)🇸🇬|新加坡|新加|狮城|(\b(SG|Singapore|Sing|SGP)\b)"
+
+[Rule]
+#Type:DOMAIN-SUFFIX,DOMAIN,DOMAIN-KEYWORD,USER-AGENT,URL-REGEX,IP-CIDR
+#Strategy:DIRECT,PROXY,REJECT
+#Options:no-resolve(only for IP-CIDR,IP-CIDR2,GEOIP,IP-ASN)
+
+GEOIP, CN, DIRECT
+FINAL, Available
+
+[Remote Rule]
+https://rule.kelee.one/Loon/Lan.lsr, policy=DIRECT, tag=LAN, enabled=true
+https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET.list, policy=Ad-Block, tag=AWAvenue-Ads-Rule, enabled=true
+https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list, policy=Ad-Block, tag=Cats-Team/AdRules, enabled=true
+https://adrules.top/adrules.list, policy=Ad-Block, tag=Ad-Rules, enabled=true
+https://kelee.one/Tool/Loon/Lsr/AI.lsr, policy=AI, tag=AI, enabled=true
+https://rule.kelee.one/Loon/Apple.lsr, policy=Apple, tag=Apple, enabled=true
+https://rule.kelee.one/Loon/BiliBili.lsr, policy=BiliBili, tag=BiliBili, enabled=true
+https://rule.kelee.one/Loon/Disney.lsr, policy=Disney, tag=Disney, enabled=true
+https://rule.kelee.one/Loon/Game.lsr, policy=Game, tag=Game, enabled=true
+https://rule.kelee.one/Loon/Google.lsr, policy=Google, tag=Google, enabled=true
+https://rule.kelee.one/Loon/Instagram.lsr, policy=Instagram, tag=Instagram, enabled=true
+https://rule.kelee.one/Loon/Microsoft.lsr, policy=Microsoft, tag=Microsoft, enabled=true
+https://rule.kelee.one/Loon/Netflix.lsr, policy=Netflix, tag=Netflix, enabled=true
+https://rule.kelee.one/Loon/PayPal.lsr, policy=PayPal, tag=PayPal, enabled=true
+https://rule.kelee.one/Loon/Speedtest.lsr, policy=Speedtest, tag=Speedtest, enabled=true
+https://rule.kelee.one/Loon/Spotify.lsr, policy=Spotify, tag=Spotify, enabled=true
+https://rule.kelee.one/Loon/Telegram.lsr, policy=Telegram, tag=Telegram, enabled=true
+https://rule.kelee.one/Loon/TikTok.lsr, policy=TikTok, tag=TikTok, enabled=true
+https://rule.kelee.one/Loon/Twitter.lsr, policy=Twitter, tag=Twitter, enabled=true
+https://rule.kelee.one/Loon/YouTube.lsr, policy=YouTube, tag=YouTube, enabled=true
+https://rule.kelee.one/Loon/ChinaTelecom.lsr, policy=DIRECT, tag=Telegram, enabled=true
+https://rule.kelee.one/Loon/ChinaUnicom.lsr, policy=DIRECT, tag=Telegram, enabled=true
+https://rule.kelee.one/Loon/ChinaMobile.lsr, policy=DIRECT, tag=Telegram, enabled=true
+https://rule.kelee.one/Loon/Global.lsr, policy=Available, tag=Global, enabled=true
+https://rule.kelee.one/Loon/ChinaMax.lsr, policy=DIRECT, tag=ChinaMax, enabled=true
+https://rule.kelee.one/Loon/ChinaASN.lsr, policy=DIRECT, tag=ChinaASN, enabled=true
+
+[Rewrite]
+
+[Script]
+
+[Mitm]
+hostname=
+ca-p12=
+ca-passphrase=
+skip-server-cert-verify=false
