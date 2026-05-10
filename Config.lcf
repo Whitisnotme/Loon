@@ -1,6 +1,7 @@
 #Loon Config
 #Date: 2026.05.10
 #Author: Whitisnotme
+#GitHub Repo: https://github.com/Whitisnotme/Loon
 
 [General]
 ip-mode = v4-only
