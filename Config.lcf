@@ -3,30 +3,30 @@
 #Author: Whitisnotme
 
 [General]
-ip-mode= v4-only
-ipv6-vif= off
-hijack-dns= *:53
-dns-server= 223.5.5.5, 119.29.29.29
-doh-server= https://cloudflare-dns.com/dns-query, https://dns.google/dns-query
-doq-server= quic://unfiltered.adguard-dns.com
-sni-sniffing= true
-disable-stun= true
-dns-reject-mode= LoopbackIP
-domain-reject-mode= DNS
-udp-fallback-mode= REJECT
-internet-test-url= http://connectivitycheck.platform.hicloud.com/generate_204
-proxy-test-url= http://www.gstatic.com/generate_204
-test-timeout= 5
-interface-mode= auto
-disconnect-on-policy-change= false
-allow-wifi-access= true
-mitm-on-wifi-access= true
-wifi-access-http-port= 12700
-wifi-access-socks5-port= 12701
+ip-mode = v4-only
+ipv6-vif = off
+hijack-dns = *:53
+dns-server = 223.5.5.5, 119.29.29.29
+doh-server = https://cloudflare-dns.com/dns-query, https://dns.google/dns-query
+doq-server = quic://unfiltered.adguard-dns.com
+sni-sniffing = true
+disable-stun = true
+dns-reject-mode = LoopbackIP
+domain-reject-mode = DNS
+udp-fallback-mode = REJECT
+internet-test-url = http://connectivitycheck.platform.hicloud.com/generate_204
+proxy-test-url = http://www.gstatic.com/generate_204
+test-timeout = 5
+interface-mode = auto
+disconnect-on-policy-change = false
+allow-wifi-access = true
+mitm-on-wifi-access = true
+wifi-access-http-port = 12700
+wifi-access-socks5-port = 12701
 skip-proxy = 192.168.0.0/16, 172.16.0.0/12, 10.0.0.0/8, localhost, *.local, e.crashlynatics.com
 bypass-tun = 10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12, 192.0.0.0/24, 192.0.2.0/24, 192.88.99.0/24, 192.168.0.0/16, 198.51.100.0/24, 203.0.113.0/24, 224.0.0.0/4, 255.255.255.255/32
-geoip-url= https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country.mmdb
-ipasn-url= https://raw.githubusercontent.com/Loyalsoldier/geoip/release/GeoLite2-ASN.mmdb
+geoip-url = https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country.mmdb
+ipasn-url = https://raw.githubusercontent.com/Loyalsoldier/geoip/release/GeoLite2-ASN.mmdb
 
 [Proxy]
 
@@ -100,9 +100,9 @@ https://rule.kelee.one/Loon/Telegram.lsr, policy=Telegram, tag=Telegram, enabled
 https://rule.kelee.one/Loon/TikTok.lsr, policy=TikTok, tag=TikTok, enabled=true
 https://rule.kelee.one/Loon/Twitter.lsr, policy=Twitter, tag=Twitter, enabled=true
 https://rule.kelee.one/Loon/YouTube.lsr, policy=YouTube, tag=YouTube, enabled=true
-https://rule.kelee.one/Loon/ChinaTelecom.lsr, policy=DIRECT, tag=Telegram, enabled=true
-https://rule.kelee.one/Loon/ChinaUnicom.lsr, policy=DIRECT, tag=Telegram, enabled=true
-https://rule.kelee.one/Loon/ChinaMobile.lsr, policy=DIRECT, tag=Telegram, enabled=true
+https://rule.kelee.one/Loon/ChinaTelecom.lsr, policy=DIRECT, tag=ChinaTelecom, enabled=true
+https://rule.kelee.one/Loon/ChinaUnicom.lsr, policy=DIRECT, tag=ChinaUnicom, enabled=true
+https://rule.kelee.one/Loon/ChinaMobile.lsr, policy=DIRECT, tag=ChinaMobile, enabled=true
 https://rule.kelee.one/Loon/Global.lsr, policy=Available, tag=Global, enabled=true
 https://rule.kelee.one/Loon/ChinaMax.lsr, policy=DIRECT, tag=ChinaMax, enabled=true
 https://rule.kelee.one/Loon/ChinaASN.lsr, policy=DIRECT, tag=ChinaASN, enabled=true
